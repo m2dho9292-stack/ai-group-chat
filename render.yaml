@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-group-chat
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 server.py
+    healthCheckPath: /health
+    envVars:
+      - key: ROOM_KEY
+        generateValue: true
